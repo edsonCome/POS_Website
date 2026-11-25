@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64">
+  <!-- Centro de Integridade Pública (CIP) Emblem + Wordmark -->
+  <g transform="translate(10, 10)">
+    <rect x="0" y="0" width="44" height="44" rx="10" fill="#991B1B"/>
+    <!-- Three architectural integrity pillars -->
+    <rect x="10" y="13" width="4.5" height="20" rx="1" fill="#FFFFFF"/>
+    <rect x="19.7" y="10" width="4.5" height="23" rx="1" fill="#FDE68A"/>
+    <rect x="29.5" y="13" width="4.5" height="20" rx="1" fill="#FFFFFF"/>
+    <rect x="8" y="34.5" width="28" height="2.5" rx="1" fill="#FFFFFF"/>
+  </g>
+  <text x="66" y="27" font-family="'Inter', 'Arial', sans-serif" font-weight="900" font-size="17" fill="#141545" letter-spacing="1.2">CIP</text>
+  <text x="66" y="41" font-family="'Inter', 'Arial', sans-serif" font-weight="700" font-size="9.8" fill="#991B1B">CENTRO DE INTEGRIDADE</text>
+  <text x="66" y="53" font-family="'Inter', 'Arial', sans-serif" font-weight="600" font-size="9.5" fill="#475569">PÚBLICA • MOÇAMBIQUE</text>
+</svg>

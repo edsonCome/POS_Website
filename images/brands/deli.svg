@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" width="160" height="50">
+  <!-- Deli Official Red Logo Vector -->
+  <g fill="#E3001B">
+    <path d="M18 10 h15 c14 0 22 8 22 19 c0 11 -8 19 -22 19 h-15 z m12 30 h3 c8 0 12 -4 12 -11 c0 -7 -4 -11 -12 -11 h-3 z" fill="#E3001B"/>
+    <path d="M60 26 c0 -8 6 -14 15 -14 c9 0 14 6 14 14 v2 h-20 c0 5 3 8 8 8 c3 0 6 -2 7 -4 l7 3 c-3 5 -8 8 -14 8 c-10 0 -17 -7 -17 -17 z m20 -3 c0 -4 -2 -6 -5 -6 c-4 0 -6 2 -7 6 z" fill="#E3001B"/>
+    <path d="M96 6 h9 v42 h-9 z" fill="#E3001B"/>
+    <circle cx="116" cy="11" r="5" fill="#E3001B"/>
+    <path d="M112 18 h9 v30 h-9 z" fill="#E3001B"/>
+  </g>
+</svg>

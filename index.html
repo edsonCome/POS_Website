@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="pt">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="author" content="POS Pro-Office Solution">
+  <link rel="shortcut icon" href="images/logo.png">
+
+  <meta name="description"
+    content="POS Pro-Office Solution — Fornecimento corporativo de material de escritório, papelaria selecionada, consumíveis originais de informática e mobiliário em Maputo, Moçambique." />
+  <meta name="keywords"
+    content="papelaria mocambique, consumiveis maputo, material escritorio pos, toners hp mocambique, resma papel a4 maputo, mobiliario escritorio" />
+
+  <!-- Bootstrap CSS -->
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+  <link href="css/tiny-slider.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <title>POS Pro-Office Solution — Papelaria, Consumíveis & Material de Escritório em Moçambique</title>
+</head>
+
+<body>
+
+  <!-- Start Header/Navigation -->
+  <nav class="custom-navbar navbar navbar-expand-md navbar-dark bg-dark" aria-label="POS navigation bar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <div class="brand-logo-pill">
+          <img src="images/logo.png" alt="POS Pro-Office Solution Logo">
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsPOS"
+        aria-controls="navbarsPOS" aria-expanded="false" aria-label="Alternar navegação">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarsPOS">
+        <ul class="custom-navbar-nav navbar-nav ms-auto mb-2 mb-md-0">
+          <li class="nav-item active">
+            <a class="nav-link" href="index.html">Início</a>
+          </li>
+          <li><a class="nav-link" href="shop.html">Catálogo</a></li>
+          <li><a class="nav-link" href="about.html">Sobre Nós</a></li>
+          <li><a class="nav-link" href="services.html">Serviços</a></li>
+          <li><a class="nav-link" href="contact.html">Contactos</a></li>
+        </ul>
+
+        <ul class="custom-navbar-cta navbar-nav mb-2 mb-md-0 ms-5">
+          <li><a class="nav-link" href="contact.html" title="Área de Cliente / Suporte B2B"><img src="images/user.svg"
+                alt="Utilizador"></a></li>
+          <li>
+            <a class="nav-link open-cart-drawer" href="cart.html" title="Lista de Cotação">
+              <img src="images/cart.svg" alt="Carrinho">
+              <span class="cart-badge" style="display: none;">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- End Header/Navigation -->
+
+  <!-- Start Hero Carousel Section (Mantém o design e navega pelos 4 pilares) -->
+  <div id="heroCarousel" class="carousel slide carousel-fade hero-carousel" data-bs-ride="carousel"
+    data-bs-interval="5000">
+
+    <!-- Canvas de Animação Corporativa Interativa (Papelaria, Folhas 3D e Blueprint) -->
+    <canvas id="heroBgCanvas" class="hero-bg-canvas" aria-hidden="true"></canvas>
+
+    <!-- Carousel Indicators (Pills elegantes) -->
+    <div class="carousel-indicators hero-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+        aria-label="Slide 1">
+        <span class="indicator-num">01</span>
+        <span class="indicator-title">Papelaria</span>
+      </button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2">
+        <span class="indicator-num">02</span>
+        <span class="indicator-title">Mobiliário</span>
+      </button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3">
+        <span class="indicator-num">03</span>
+        <span class="indicator-title">Consumíveis</span>
+      </button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3" aria-label="Slide 4">
+        <span class="indicator-num">04</span>
+        <span class="indicator-title">Gráfica</span>
+      </button>
+    </div>
+
+    <div class="carousel-inner">
+
+      <!-- SLIDE 1: Papelaria & Material de Escritório -->
+      <div class="carousel-item active">
+        <div class="hero">
+          <div class="container">
+            <div class="row justify-content-between align-items-center">
+              <div class="col-lg-6">
+                <div class="intro-excerpt">
+                  <div class="hero-tagline">
+                    <i class="fas fa-pencil-alt"></i> Papelaria & Escritório • NUIT 401168826
+                  </div>
+                  <h1>Fornecimento de Artigos de<br><span class="highlight-cyan">Papelaria e Escritório</span></h1>
+                  <p class="mb-4">
+                    Cadernos executivos, resmas A4 Navigator, blocos pautados, canetas e organizadores. Reposição rápida
+                    em 24h sem falhas de stock para empresas e instituições em Moçambique.
+                  </p>
+                  <p>
+                    <a href="shop.html" class="btn btn-secondary me-2">Explorar Catálogo</a>
+                    <a href="contact.html" class="btn btn-white-outline">Pedir Cotação</a>
+                  </p>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="hero-img-wrap">
+                  <img src="images/material.png" class="img-fluid hero-card-img"
+                    alt="Papelaria e Material de Escritório POS">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 2: Mobiliário de Escritório -->
+      <div class="carousel-item">
+        <div class="hero">
+          <div class="container">
+            <div class="row justify-content-between align-items-center">
+              <div class="col-lg-6">
+                <div class="intro-excerpt">
+                  <div class="hero-tagline">
+                    <i class="fas fa-chair"></i> Mobiliário & Ergonomia • NUIT 401168826
+                  </div>
+                  <h1>Mobiliário Ergonómico e<br><span class="highlight-cyan">Funcional para Escritórios</span></h1>
+                  <p class="mb-4">
+                    Cadeiras executivas com apoio lombar certificado, secretárias em L, blocos de gavetas e estantes
+                    modulares que garantem conforto e máxima produtividade.
+                  </p>
+                  <p>
+                    <a href="shop.html" class="btn btn-secondary me-2">Ver Mobiliário</a>
+                    <a href="contact.html" class="btn btn-white-outline">Pedir Cotação</a>
+                  </p>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="hero-img-wrap">
+                  <img src="images/escritorio001.png" class="img-fluid hero-card-img"
+                    alt="Mobiliário de Escritório Ergonómico POS">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 3: Consumíveis Informáticos -->
+      <div class="carousel-item">
+        <div class="hero">
+          <div class="container">
+            <div class="row justify-content-between align-items-center">
+              <div class="col-lg-6">
+                <div class="intro-excerpt">
+                  <div class="hero-tagline">
+                    <i class="fas fa-print"></i> Consumíveis Informáticos • 100% Originais
+                  </div>
+                  <h1>Soluções Completas para o seu<br><span class="highlight-cyan">Equipamento Informático</span></h1>
+                  <p class="mb-4">
+                    Toners laser e tinteiros originais HP, Canon e Epson, impressoras de alto rendimento, periféricos,
+                    monitores e fitas com garantia autêntica e faturação a 30 dias.
+                  </p>
+                  <p>
+                    <a href="shop.html" class="btn btn-secondary me-2">Ver Consumíveis</a>
+                    <a href="contact.html" class="btn btn-white-outline">Pedir Cotação</a>
+                  </p>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="hero-img-wrap">
+                  <img src="images/equipamento informatico.png" class="img-fluid hero-card-img"
+                    alt="Consumíveis Informáticos Originais POS">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 4: Material Gráfico -->
+      <div class="carousel-item">
+        <div class="hero">
+          <div class="container">
+            <div class="row justify-content-between align-items-center">
+              <div class="col-lg-6">
+                <div class="intro-excerpt">
+                  <div class="hero-tagline">
+                    <i class="fas fa-images"></i> Material Gráfico & Impressão
+                  </div>
+                  <h1>Impressão de Materiais Gráficos<br><span class="highlight-cyan">de Alta Qualidade</span></h1>
+                  <p class="mb-4">
+                    Brochuras corporativas, agendas institucionais, catálogos, blocos personalizados, pastas para
+                    conferências e brindes promocionais com acabamento profissional.
+                  </p>
+                  <p>
+                    <a href="services.html" class="btn btn-secondary me-2">Serviços Gráficos</a>
+                    <a href="contact.html" class="btn btn-white-outline">Pedir Amostra</a>
+                  </p>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="hero-img-wrap">
+                  <img src="images/grafica001.png" class="img-fluid hero-card-img"
+                    alt="Impressão de Material Gráfico POS">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Carousel Controls (Previous / Next) -->
+    <button class="carousel-control-prev hero-control" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev"
+      aria-label="Anterior">
+      <span class="hero-control-btn"><i class="fas fa-chevron-left"></i></span>
+    </button>
+    <button class="carousel-control-next hero-control" type="button" data-bs-target="#heroCarousel" data-bs-slide="next"
+      aria-label="Seguinte">
+      <span class="hero-control-btn"><i class="fas fa-chevron-right"></i></span>
+    </button>
+
+  </div>
+  <!-- End Hero Carousel Section -->
+
+  <!-- Start B2B Trust Strip -->
+  <div class="b2b-trust-strip">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-6 col-lg-3">
+          <div class="trust-item">
+            <div class="trust-item-icon">
+              <i class="fas fa-truck-fast"></i>
+            </div>
+            <div class="trust-item-text">
+              <h4>Entrega Rápida 24h</h4>
+              <p>Envio direto ao seu escritório em Maputo e Matola.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="trust-item">
+            <div class="trust-item-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <div class="trust-item-text">
+              <h4>100% Originais</h4>
+              <p>Garantia oficial HP, Canon, Epson e Navigator.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="trust-item">
+            <div class="trust-item-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <div class="trust-item-text">
+              <h4>Cotação em 2 Horas</h4>
+              <p>Resposta ágil para pedidos e concursos públicos.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="trust-item">
+            <div class="trust-item-icon">
+              <i class="fas fa-file-invoice-dollar"></i>
+            </div>
+            <div class="trust-item-text">
+              <h4>Faturação Mensal</h4>
+              <p>Condições flexíveis a 30 dias para empresas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- End B2B Trust Strip -->
+
+  <!-- Start Product Section (Furni Signature Grid) -->
+  <div class="product-section">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- Start Column 1: Info -->
+        <div class="col-md-12 col-lg-3 mb-5 mb-lg-0">
+          <span class="section-subtitle">Destaques em Stock</span>
+          <h2 class="mb-4 section-title">Material Corporativo de Qualidade Superior.</h2>
+          <p class="mb-4 text-muted">
+            Os essenciais de papelaria e consumíveis com maior rotatividade nas empresas clientes POS em Moçambique.
+            Stock permanente e reposição imediata.
+          </p>
+          <p><a href="shop.html" class="btn btn-primary">Ver Catálogo Completo</a></p>
+        </div>
+        <!-- End Column 1 -->
+
+        <!-- Start Column 2: Resma A4 -->
+        <div class="col-12 col-md-4 col-lg-3 mb-5 mb-md-0">
+          <div class="product-item" onclick="addQuoteItem('POS-A480')">
+            <span class="product-sku">REF. POS-A480</span>
+            <img src="images/img002.jpg" class="img-fluid product-thumbnail" alt="Resma Papel A4 80g">
+            <h3 class="product-title">Resma Papel A4 80g Premium</h3>
+            <div class="product-price-wrap">
+              <span class="badge-sob-cotacao"><i class="fas fa-file-invoice me-1"></i> Sob Cotação</span>
+            </div>
+
+            <span class="icon-cross" title="Adicionar à Cotação">
+              <i class="fas fa-plus"></i>
+            </span>
+          </div>
+        </div>
+        <!-- End Column 2 -->
+
+        <!-- Start Column 3: Toner Laser -->
+        <div class="col-12 col-md-4 col-lg-3 mb-5 mb-md-0">
+          <div class="product-item" onclick="addQuoteItem('POS-TN85')">
+            <span class="product-sku">REF. POS-TN85</span>
+            <img src="images/toner.png" class="img-fluid product-thumbnail" alt="Toner Laser Preto HP">
+            <h3 class="product-title">Toner Laser Preto Alta Capacidade</h3>
+            <div class="product-price-wrap">
+              <span class="badge-sob-cotacao"><i class="fas fa-file-invoice me-1"></i> Sob Cotação</span>
+            </div>
+
+            <span class="icon-cross" title="Adicionar à Cotação">
+              <i class="fas fa-plus"></i>
+            </span>
+          </div>
+        </div>
+        <!-- End Column 3 -->
+
+        <!-- Start Column 4: Esferográficas -->
+        <div class="col-12 col-md-4 col-lg-3 mb-5 mb-md-0">
+          <div class="product-item" onclick="addQuoteItem('POS-ES12')">
+            <span class="product-sku">REF. POS-ES12</span>
+            <img src="images/caneta.jpg" class="img-fluid product-thumbnail" alt="Conjunto Canetas Executivas">
+            <h3 class="product-title">Esferográficas Executivas (12 un)</h3>
+            <div class="product-price-wrap">
+              <span class="badge-sob-cotacao"><i class="fas fa-file-invoice me-1"></i> Sob Cotação</span>
+            </div>
+
+            <span class="icon-cross" title="Adicionar à Cotação">
+              <i class="fas fa-plus"></i>
+            </span>
+          </div>
+        </div>
+        <!-- End Column 4 -->
+
+      </div>
+    </div>
+  </div>
+  <!-- End Product Section -->
+
+  <!-- Start Why Choose Us Section -->
+  <div class="why-choose-section">
+    <div class="container">
+      <div class="row justify-content-between align-items-center">
+        <div class="col-lg-6">
+          <span class="section-subtitle">Vantagens Competitivas</span>
+          <h2 class="section-title">Porquê Escolher a Pro-Office Solution</h2>
+          <p class="text-muted">
+            Mais de uma década de experiência no mercado moçambicano a abastecer instituições públicas, organizações não
+            governamentais e empresas do setor privado com rigor e transparência.
+          </p>
+
+          <div class="row my-5">
+            <div class="col-6 col-md-6">
+              <div class="feature">
+                <div class="icon">
+                  <img src="images/truck.svg" alt="Entrega Rápida" class="imf-fluid">
+                </div>
+                <h3>Entrega Ágil & Gratuita</h3>
+                <p>Logística própria em Maputo e despachos seguros para todas as capitais provinciais do país.</p>
+              </div>
+            </div>
+
+            <div class="col-6 col-md-6">
+              <div class="feature">
+                <div class="icon">
+                  <img src="images/bag.svg" alt="Facilidade B2B" class="imf-fluid">
+                </div>
+                <h3>Cotações Rápidas B2B</h3>
+                <p>Emissão de propostas comerciais detalhadas com NUIT em menos de 2 horas úteis.</p>
+              </div>
+            </div>
+
+            <div class="col-6 col-md-6">
+              <div class="feature">
+                <div class="icon">
+                  <img src="images/support.svg" alt="Gestor Dedicado" class="imf-fluid">
+                </div>
+                <h3>Gestor de Conta Exclusivo</h3>
+                <p>Acompanhamento personalizado por um consultor sénior para suprir todas as rotinas do seu escritório.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-6 col-md-6">
+              <div class="feature">
+                <div class="icon">
+                  <img src="images/return.svg" alt="Garantia" class="imf-fluid">
+                </div>
+                <h3>Garantia & Troca Fácil</h3>
+                <p>Substituição imediata de qualquer consumível com anomalia. Produtos 100% certificados.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="img-wrap">
+            <img src="images/impressora.jpg" alt="Estação Corporativa POS" class="img-fluid">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <!-- End Why Choose Us Section -->
+
+  <!-- Start We Help Section (Furni Mosaic Grid) -->
+  <div class="we-help-section">
+    <div class="container">
+      <div class="row justify-content-between align-items-center">
+        <div class="col-lg-7 mb-5 mb-lg-0">
+          <div class="imgs-grid">
+            <div class="grid grid-1">
+              <img src="images/cadeira.jpg" alt="Equipamentos POS" style="width:100%; height:100%; object-fit:cover;">
+            </div>
+            <div class="grid grid-2">
+              <img src="images/agenda.jpg" alt="Escrita e Papelaria" style="width:100%; height:100%; object-fit:cover;">
+            </div>
+            <div class="grid grid-3">
+              <img src="images/pasta de arquivo.jpg" alt="Arquivo e Pastas"
+                style="width:100%; height:100%; object-fit:cover;">
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5 ps-lg-5">
+          <span class="section-subtitle">Produtividade no Trabalho</span>
+          <h2 class="section-title mb-4">Apoiamos a sua Empresa a Criar um Escritório Eficiente</h2>
+          <p class="text-muted">
+            Eliminamos os atrasos de abastecimento da sua equipa. Desenvolvemos planos de reposição programada que
+            reduzem até 30% dos custos operacionais com consumíveis de impressão e material de escritório.
+          </p>
+
+          <ul class="list-unstyled custom-list my-4">
+            <li>Fornecimento contínuo sem rupturas de stock</li>
+            <li>Faturação mensal agregada com NUIT 401168826</li>
+            <li>Consultoria em ergonomia e mobiliário</li>
+            <li>Apoio integral em concursos e contratação pública</li>
+          </ul>
+          <p>
+            <a href="services.html" class="btn btn-primary me-2">Conhecer Serviços</a>
+            <a href="contact.html" class="btn btn-white-outline text-primary border-primary">Fale Connosco</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- End We Help Section -->
+
+  <!-- Start Popular Product Categories -->
+  <div class="popular-product">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-12 col-md-6 col-lg-4 mb-4 mb-lg-0">
+          <div class="product-item-sm d-flex align-items-center">
+            <div class="thumbnail">
+              <img src="images/agenda.jpg" alt="Escrita e Blocos" class="img-fluid">
+            </div>
+            <div class="pt-2">
+              <h3>Escrita & Blocos</h3>
+              <p>Canetas executivas, marcadores fluorescentes e blocos pautados de alta gramagem.</p>
+              <p><a href="shop.html">Explorar Linha <i class="fas fa-arrow-right ms-1"></i></a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 mb-4 mb-lg-0">
+          <div class="product-item-sm d-flex align-items-center">
+            <div class="thumbnail">
+              <img src="images/pasta de arquivo.jpg" alt="Arquivo e Pastas" class="img-fluid">
+            </div>
+            <div class="pt-2">
+              <h3>Arquivo & Pastas</h3>
+              <p>Pastas de arquivo de alavanca larga, caixas de arquivo morto e separadores.</p>
+              <p><a href="shop.html">Explorar Linha <i class="fas fa-arrow-right ms-1"></i></a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 mb-4 mb-lg-0">
+          <div class="product-item-sm d-flex align-items-center">
+            <div class="thumbnail">
+              <img src="images/mesa de escritorio.jpg" alt="Mobiliário Ergonómico" class="img-fluid">
+            </div>
+            <div class="pt-2">
+              <h3>Mobiliário & Cadeiras</h3>
+              <p>Cadeiras com certificação ergonómica, secretárias executivas e estantes modulares.</p>
+              <p><a href="shop.html">Explorar Linha <i class="fas fa-arrow-right ms-1"></i></a></p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <!-- End Popular Product Categories -->
+
+  <!-- Start Testimonial Slider (Real Clients) -->
+  <div class="testimonial-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-7 mx-auto text-center mb-4">
+          <span class="section-subtitle">Confiança Comprovada</span>
+          <h2 class="section-title">O que Dizem os Nossos Clientes</h2>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-12">
+          <div class="testimonial-slider-wrap text-center">
+
+            <div id="testimonial-nav">
+              <span class="prev" data-controls="prev"><span class="fa fa-chevron-left"></span></span>
+              <span class="next" data-controls="next"><span class="fa fa-chevron-right"></span></span>
+            </div>
+
+            <div class="testimonial-slider">
+
+              <!-- Item 1: Parque Nacional de Limpopo -->
+              <div class="item">
+                <div class="row justify-content-center">
+                  <div class="col-lg-8 mx-auto">
+                    <div class="testimonial-block text-center">
+                      <blockquote class="mb-5">
+                        <p>&ldquo;A POS tem sido fundamental no abastecimento fiável de materiais de escritório e
+                          consumíveis para a nossa gestão e operações de conservação no Parque Nacional do Limpopo.
+                          Respostas céleres e material sempre de alta qualidade.&rdquo;</p>
+                      </blockquote>
+
+                      <div class="author-info">
+                        <div class="client-logo-badge">
+                          <img src="images/clients/pnl.svg" alt="Parque Nacional do Limpopo">
+                        </div>
+                        <h3 class="font-weight-bold">Parque Nacional do Limpopo</h3>
+                        <span class="position d-block mb-3">Gestão de Operações & Conservação</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- END item -->
+
+              <!-- Item 2: Elizabeth Glaser Gaza -->
+              <div class="item">
+                <div class="row justify-content-center">
+                  <div class="col-lg-8 mx-auto">
+                    <div class="testimonial-block text-center">
+                      <blockquote class="mb-5">
+                        <p>&ldquo;Rapidez na resposta a cotações e pontualidade exemplar nas entregas destinadas às
+                          nossas delegações de saúde em Gaza. Excelente serviço de acompanhamento B2B com faturação
+                          transparente.&rdquo;</p>
+                      </blockquote>
+
+                      <div class="author-info">
+                        <div class="client-logo-badge">
+                          <img src="images/clients/egpaf.svg" alt="Elizabeth Glaser Pediatric AIDS Foundation">
+                        </div>
+                        <h3 class="font-weight-bold">Elizabeth Glaser Pediatric AIDS Foundation</h3>
+                        <span class="position d-block mb-3">Delegação Provincial de Gaza, Moçambique</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- END item -->
+
+              <!-- Item 3: CIP Moçambique -->
+              <div class="item">
+                <div class="row justify-content-center">
+                  <div class="col-lg-8 mx-auto">
+                    <div class="testimonial-block text-center">
+                      <blockquote class="mb-5">
+                        <p>&ldquo;Parceiro de total confiança para papelaria, toners originais e equipamento de suporte
+                          administrativo. Destacamos o cumprimento rigoroso dos prazos e a conformidade fiscal
+                          exemplar.&rdquo;</p>
+                      </blockquote>
+
+                      <div class="author-info">
+                        <div class="client-logo-badge">
+                          <img src="images/clients/cip.svg" alt="Centro de Integridade Pública">
+                        </div>
+                        <h3 class="font-weight-bold">Centro de Integridade Pública (CIP)</h3>
+                        <span class="position d-block mb-3">Coordenação Administrativa & Finanças</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- END item -->
+
+              <!-- Item 4: ADRA Moçambique -->
+              <div class="item">
+                <div class="row justify-content-center">
+                  <div class="col-lg-8 mx-auto">
+                    <div class="testimonial-block text-center">
+                      <blockquote class="mb-5">
+                        <p>&ldquo;A capacidade de suprir as nossas encomendas volumosas de materiais de formação e
+                          papelaria institucional coloca a POS como fornecedor prioritário da nossa organização
+                          humanitária.&rdquo;</p>
+                      </blockquote>
+
+                      <div class="author-info">
+                        <div class="client-logo-badge">
+                          <img src="images/clients/adra.svg" alt="ADRA Moçambique">
+                        </div>
+                        <h3 class="font-weight-bold">ADRA Moçambique</h3>
+                        <span class="position d-block mb-3">Direção de Logística & Procurement</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- END item -->
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- End Testimonial Slider -->
+
+  <!-- Start Blog Section -->
+  <div class="blog-section">
+    <div class="container">
+      <div class="row mb-5 align-items-end">
+        <div class="col-md-6">
+          <span class="section-subtitle">Artigos & Guia de Gestão</span>
+          <h2 class="section-title">Dicas Corporativas</h2>
+        </div>
+        <div class="col-md-6 text-start text-md-end">
+          <a href="contact.html" class="more">Pedir Assessoria Técnica <i class="fas fa-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="post-entry">
+            <a href="services.html" class="post-thumbnail">
+              <img src="images/banner.jpg" alt="Redução de Custos de Impressão" class="img-fluid">
+            </a>
+            <div class="post-content-entry">
+              <h3><a href="services.html">Como Reduzir Custos de Impressão na Empresa até 35%</a></h3>
+              <div class="meta">
+                <span>Por <a href="#">Consultoria POS</a></span> &bull; <span>Atualizado 2026</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="post-entry">
+            <a href="services.html" class="post-thumbnail">
+              <img src="images/escritorio001.png" alt="Ergonomia no Posto de Trabalho" class="img-fluid">
+            </a>
+            <div class="post-content-entry">
+              <h3><a href="services.html">Guia de Ergonomia: A Cadeira Certa para Reduzir a Fadiga</a></h3>
+              <div class="meta">
+                <span>Por <a href="#">Especialistas em Posto de Trabalho</a></span> &bull; <span>Saúde
+                  Ocupacional</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="post-entry">
+            <a href="services.html" class="post-thumbnail">
+              <img src="images/Organizador de Secretária Modular.jpg" alt="Gestão Documental" class="img-fluid">
+            </a>
+            <div class="post-content-entry">
+              <h3><a href="services.html">Gestão Documental & Arquivo: Organização que Poupa Horas</a></h3>
+              <div class="meta">
+                <span>Por <a href="#">Arquivo Corporativo</a></span> &bull; <span>Produtividade</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <!-- End Blog Section -->
+
+  <!-- Start Brands Partners Strip -->
+  <section class="brands-section">
+    <div class="container text-center">
+      <span class="section-subtitle">Parceiros &amp; Distribuição</span>
+      <h2 class="section-title mb-4">Trabalhamos com as Melhores Marcas</h2>
+      <div class="brands-container">
+        <div class="brand-logo" title="BIC">
+          <img src="images/logoBic.jpg" alt="BIC">
+        </div>
+        <div class="brand-logo" title="Deli">
+          <img src="images/logo Deli.jpg" alt="Deli">
+        </div>
+        <div class="brand-logo" title="Bantex">
+          <img src="images/brands/bantex.svg" alt="Bantex">
+        </div>
+        <div class="brand-logo" title="HP">
+          <img src="images/logo HP.jpg" alt="HP">
+        </div>
+        <div class="brand-logo" title="Canon">
+          <img src="images/loco Canon.jpg" alt="Canon">
+        </div>
+        <div class="brand-logo" title="Epson">
+          <img src="images/Logo Epson.jpg" alt="Epson">
+        </div>
+        <div class="brand-logo" title="Dell">
+          <img src="images/Logo dell.jpg" alt="Dell">
+        </div>
+        <div class="brand-logo" title="Apple">
+          <img src="images/Logo Apple.jpg" alt="Apple">
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End Brands Partners Strip -->
+
+  <!-- Start Footer Section -->
+  <footer class="footer-section">
+    <div class="container relative">
+
+      <!-- Subscription Form -->
+      <div class="row">
+        <div class="col-lg-8">
+          <div class="subscription-form">
+            <h3 class="d-flex align-items-center">
+              <span class="me-2"><img src="images/envelope-outline.svg" alt="Envelope" class="img-fluid"
+                  style="width:24px;filter:brightness(0) invert(1);"></span>
+              <span>Receba o Nosso Catálogo Corporativo B2B</span>
+            </h3>
+            <p>Enviamos periodicamente atualizações de stock, condições de faturação mensal e ofertas corporativas
+              exclusivas para empresas em Moçambique.</p>
+
+            <form action="#" class="row g-3"
+              onsubmit="event.preventDefault(); alert('Obrigado! O catálogo corporativo da POS foi enviado para o seu email.');">
+              <div class="col-auto flex-grow-1">
+                <input type="text" class="form-control" placeholder="Nome da sua empresa ou responsável" required>
+              </div>
+              <div class="col-auto flex-grow-1">
+                <input type="email" class="form-control" placeholder="Email corporativo" required>
+              </div>
+              <div class="col-auto">
+                <button class="btn btn-secondary">
+                  <span class="fa fa-paper-plane me-1"></span> Solicitar Catálogo
+                </button>
+              </div>
+            </form>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-5 mb-5">
+        <div class="col-lg-4">
+          <div class="mb-4 footer-logo-wrap">
+            <img src="images/logo.png" alt="POS Pro-Office Solution" style="height: 48px; width: auto;">
+          </div>
+          <p class="footer-about-text">
+            A POS Pro-Office Solution é o seu parceiro de confiança para fornecimento completo de material de
+            escritório, consumíveis originais de informática, papelaria executiva e mobiliário em Moçambique.
+          </p>
+
+          <ul class="contact-mini-list">
+            <li><i class="fa fa-map-marker-alt"></i> Avenida da Malhangalene, Loja 49, R/C, Maputo, Moçambique</li>
+            <li><i class="fa fa-phone"></i> +258 84 56 86 905 | +258 87 08 09 009</li>
+            <li><i class="fa fa-envelope"></i> comercial@posprooficesolution.com</li>
+            <li><i class="fa fa-id-card"></i> NUIT: 401168826 | Registo Comercial: 101392015</li>
+          </ul>
+
+          <ul class="list-unstyled custom-social">
+            <li><a href="#"><span class="fa fa-brands fa-facebook-f"></span></a></li>
+            <li><a href="#"><span class="fa fa-brands fa-linkedin-in"></span></a></li>
+            <li><a href="#"><span class="fa fa-brands fa-instagram"></span></a></li>
+            <li><a href="https://wa.me/258845686905" target="_blank"><span class="fa fa-brands fa-whatsapp"></span></a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="row links-wrap">
+            <div class="col-6 col-sm-6 col-md-3">
+              <h4>Navegação</h4>
+              <ul class="list-unstyled">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="shop.html">Catálogo B2B</a></li>
+                <li><a href="about.html">Sobre Nós</a></li>
+                <li><a href="services.html">Serviços</a></li>
+                <li><a href="contact.html">Contactos</a></li>
+              </ul>
+            </div>
+
+            <div class="col-6 col-sm-6 col-md-3">
+              <h4>Categorias</h4>
+              <ul class="list-unstyled">
+                <li><a href="shop.html">Papel & Impressão</a></li>
+                <li><a href="shop.html">Toners Originais</a></li>
+                <li><a href="shop.html">Escrita & Pastas</a></li>
+                <li><a href="shop.html">Mobiliário de Escritório</a></li>
+                <li><a href="shop.html">Equipamentos & Máquinas</a></li>
+              </ul>
+            </div>
+
+            <div class="col-6 col-sm-6 col-md-3">
+              <h4>Soluções B2B</h4>
+              <ul class="list-unstyled">
+                <li><a href="services.html">Avenças Mensais</a></li>
+                <li><a href="services.html">Outsourcing de Impressão</a></li>
+                <li><a href="services.html">Faturação a 30 Dias</a></li>
+                <li><a href="services.html">Procurement Corporativo</a></li>
+                <li><a href="contact.html">Apoio a Concursos</a></li>
+              </ul>
+            </div>
+
+            <div class="col-6 col-sm-6 col-md-3">
+              <h4>Destaques</h4>
+              <ul class="list-unstyled">
+                <li><a href="shop.html">Papel A4 Navigator</a></li>
+                <li><a href="shop.html">Toners HP LaserJet</a></li>
+                <li><a href="shop.html">Cadeiras Ergonómicas</a></li>
+                <li><a href="shop.html">Destruidoras de Papel</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="border-top copyright">
+        <div class="row pt-4">
+          <div class="col-lg-6">
+            <p class="mb-2 text-center text-lg-start">
+              &copy; 2026 POS Pro-Office Solution, Lda. Todos os direitos reservados. NUIT: 401168826. Maputo,
+              Moçambique.
+            </p>
+          </div>
+
+          <div class="col-lg-6 text-center text-lg-end">
+            <ul class="list-unstyled d-inline-flex ms-auto">
+              <li class="me-4"><a href="#">Termos & Condições de Fornecimento</a></li>
+              <li><a href="#">Política de Privacidade</a></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </footer>
+  <!-- End Footer Section -->
+
+  <!-- Quotation Slide-Out Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeQuoteDrawer()"></div>
+  <div class="quote-drawer" id="quoteDrawer">
+    <div class="drawer-header">
+      <h3><i class="fas fa-file-invoice me-2"></i> Lista de Cotação</h3>
+      <button class="drawer-close-btn" onclick="closeQuoteDrawer()">&times;</button>
+    </div>
+    <div class="drawer-body" id="drawerItemsContainer">
+      <!-- Populated dynamically by js/custom.js -->
+    </div>
+    <div class="drawer-footer">
+      <div class="drawer-total">
+        <span>Total de Artigos:</span>
+        <span id="drawerTotalMT">0 unidades</span>
+      </div>
+      <div class="d-grid gap-2">
+        <button class="btn btn-secondary w-100" onclick="sendQuoteWhatsApp()">
+          <i class="fab fa-whatsapp me-2"></i> Enviar Proposta via WhatsApp
+        </button>
+        <a href="cart.html" class="btn btn-white-outline text-dark border-secondary w-100">
+          Ver Tabela de Cotação Completa
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/258845686905?text=Ol%C3%A1%20POS%20Pro-Office%20Solution,%20gostaria%20de%20solicitar%20uma%20cota%C3%A7%C3%A3o%20para%20a%20minha%20empresa."
+    class="floating-whatsapp" target="_blank" title="Fale connosco pelo WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/tiny-slider.js"></script>
+  <script src="js/custom.js"></script>
+</body>
+
+</html>

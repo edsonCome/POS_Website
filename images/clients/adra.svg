@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" width="220" height="64">
+  <!-- ADRA Moçambique Emblem + Wordmark -->
+  <g transform="translate(10, 10)">
+    <rect x="0" y="0" width="44" height="44" rx="10" fill="#0F6B3A"/>
+    <!-- Stylized flame / leaf emblem -->
+    <path d="M22 9 C28 16, 33 22, 31 30 C29 35, 25 37, 22 37 C19 37, 15 35, 13 30 C11 22, 16 16, 22 9 Z" fill="#FFFFFF"/>
+    <path d="M22 18 C25 22, 26 26, 24 31 C23 33, 21 33, 20 31 C18 26, 19 22, 22 18 Z" fill="#0F6B3A"/>
+  </g>
+  <text x="66" y="31" font-family="'Inter', 'Arial', sans-serif" font-weight="900" font-size="22" fill="#0F6B3A" letter-spacing="1.5">ADRA</text>
+  <text x="66" y="48" font-family="'Inter', 'Arial', sans-serif" font-weight="700" font-size="10.5" fill="#334155" letter-spacing="1.8">MOÇAMBIQUE</text>
+</svg>

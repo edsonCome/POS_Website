@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="pt">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="author" content="POS Pro-Office Solution">
+  <link rel="shortcut icon" href="images/logo.png">
+
+  <meta name="description"
+    content="Catálogo Corporativo POS — Papelaria, consumíveis de informática, toners originais, pastas de arquivo e mobiliário ergonómico em Maputo, Moçambique." />
+  <meta name="keywords"
+    content="catalogo material escritorio, comprar toners maputo, papel a4 resma mocambique, cadeiras escritorio maputo" />
+
+  <!-- Bootstrap CSS -->
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+  <link href="css/tiny-slider.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <title>Catálogo Corporativo B2B — POS Pro-Office Solution</title>
+</head>
+
+<body>
+
+  <!-- Start Header/Navigation -->
+  <nav class="custom-navbar navbar navbar-expand-md navbar-dark bg-dark" aria-label="POS navigation bar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <div class="brand-logo-pill">
+          <img src="images/logo.png" alt="POS Pro-Office Solution Logo">
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsPOS"
+        aria-controls="navbarsPOS" aria-expanded="false" aria-label="Alternar navegação">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarsPOS">
+        <ul class="custom-navbar-nav navbar-nav ms-auto mb-2 mb-md-0">
+          <li><a class="nav-link" href="index.html">Início</a></li>
+          <li class="nav-item active"><a class="nav-link" href="shop.html">Catálogo</a></li>
+          <li><a class="nav-link" href="about.html">Sobre Nós</a></li>
+          <li><a class="nav-link" href="services.html">Serviços</a></li>
+          <li><a class="nav-link" href="contact.html">Contactos</a></li>
+        </ul>
+
+        <ul class="custom-navbar-cta navbar-nav mb-2 mb-md-0 ms-5">
+          <li><a class="nav-link" href="contact.html" title="Área de Cliente / Suporte B2B"><img src="images/user.svg"
+                alt="Utilizador"></a></li>
+          <li>
+            <a class="nav-link open-cart-drawer" href="cart.html" title="Lista de Cotação">
+              <img src="images/cart.svg" alt="Carrinho">
+              <span class="cart-badge" style="display: none;">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- End Header/Navigation -->
+
+  <!-- Start Hero Section -->
+  <div class="hero">
+    <div class="container">
+      <div class="row justify-content-between align-items-center">
+        <div class="col-lg-6">
+          <div class="intro-excerpt intro-excerpt-wide hero-animate-in">
+            <div class="hero-tagline">
+              <i class="fas fa-boxes-stacked"></i> Catálogo B2B Moçambique
+            </div>
+            <h1 class="hero-catalog-title">Catálogo Corporativo de<br><span class="highlight-cyan">Produtos &amp; Consumíveis</span></h1>
+            <p class="mb-4">
+              Explore os artigos essenciais para manter o seu escritório a funcionar com máxima eficiência. Condições corporativas especiais por quantidade e faturação a 30 dias.
+            </p>
+            <div class="d-flex flex-wrap align-items-center gap-3 mt-4 hero-cta-group">
+              <button onclick="openQuoteDrawer()" class="btn btn-secondary">
+                <i class="fas fa-file-invoice me-2"></i> Ver Lista de Cotação
+              </button>
+              <a href="contact.html" class="btn btn-white-outline">
+                <i class="fas fa-paper-plane me-2"></i> Pedir Orçamento Especial
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center text-lg-end mt-4 mt-lg-0">
+          <div class="hero-img-wrap">
+            <img src="images/catalogo01.png" class="img-fluid hero-catalog-img"
+              alt="Catálogo Corporativo POS Pro-Office Solution">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- End Hero Section -->
+
+  <!-- Start Product Catalog Grid Section -->
+  <div class="untree_co-section product-section before-footer-section">
+    <div class="container">
+
+      <!-- Category Filter Pills -->
+      <div class="row mb-5">
+        <div class="col-12 text-center">
+          <div class="d-inline-flex flex-wrap gap-2 justify-content-center p-2 bg-white rounded-pill shadow-sm border">
+            <button class="btn btn-sm btn-primary rounded-pill px-3 py-2 filter-btn active" data-category="all">Todos os
+              Artigos</button>
+            <button class="btn btn-sm btn-outline-secondary rounded-pill px-3 py-2 filter-btn"
+              data-category="papel">Papel & Impressão</button>
+            <button class="btn btn-sm btn-outline-secondary rounded-pill px-3 py-2 filter-btn"
+              data-category="consumiveis">Toners & Consumíveis</button>
+            <button class="btn btn-sm btn-outline-secondary rounded-pill px-3 py-2 filter-btn"
+              data-category="escrita">Escrita & Arquivo</button>
+            <button class="btn btn-sm btn-outline-secondary rounded-pill px-3 py-2 filter-btn"
+              data-category="mobiliario">Mobiliário & Ergonomia</button>
+            <button class="btn btn-sm btn-outline-secondary rounded-pill px-3 py-2 filter-btn"
+              data-category="equipamento">Equipamentos</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4" id="catalogProductGrid">
+
+        <!-- Product 1: Resma A4 -->
+        <div class="col-12 col-md-4 col-lg-3 mb-4 product-card-col" data-cat="papel">
+          <div class="product-item" onclick="addQuoteItem('POS-A480')">
+            <span class="product-sku">REF. POS-A480</span>
+            <img src="images/img002.jpg" class="img-fluid product-thumbnail" alt="Resma Papel A4 80g">
+            <h3 class="product-title">Resma Papel A4 80g Navigator</h3>
+            <div class="product-price-wrap">
+              <span class="badge-sob-cotacao"><i class="fas fa-file-invoice me-1"></i> Sob Cotação</span>
+            </div>
+            <span class="icon-cross" title="Adicionar à Lista de Cotação">
+              <i class="fas fa-plus"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- Product 2: Toner Laser -->
+        <div class="col-12 col-md-4 col-lg-3 mb-4 product-card-col" data-cat="consumiveis">
+          <div class="product-item" onclick="addQuoteItem('POS-TN85')">
+            <span class="product-sku">REF. POS-TN85</span>
+            <img src="images/toner.png" class="img-fluid product-thumbnail" alt="Toner Laser HP 85A">
+            <h3 class="product-title">Toner Laser HP 85A Original</h3>
+            <div class="product-price-wrap">
+              <span class="badge-sob-cotacao"><i class="fas fa-file-invoice me-1"></i> Sob Cotação</span>
+            </div>
+            <span class="icon-cross" title="Adicionar à Lista de Cotação">
+              <i class="fas fa-plus"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- Product 3: Canetas Executivas -->
+        <div class="col-12 col-md-4 col-lg-3 mb-4 product-card-col" data-cat="escrita">
+          <div class="product-item" onclick="addQuoteItem('POS-ES12')">
+            <span class="product-sku">REF. POS-ES12</span>
+            <img src="images/caneta profissional.jpg" class="img-fluid product-thumbnail"
+              alt="Conjunto Canetas Executivas">
+            <h3 class="product-title">Esferográficas Executivas (Caixa 12)</h3>
+            <div class="product-price-wrap">
+              <span class="badge-sob-cotacao"><i class="fas fa-file-invoice me-1"></i> Sob Cotação</span>
+            </div>
+            <span class="icon-cross" title="Adicionar à Lista de Cotação">
+              <i class="fas fa-plus"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- Product 4: Organizador de Secretária -->
+        <div class="col-12 col-md-4 col-lg-3 mb-4 product-card-col" data-cat="equipamento">
+          <div class="product-item" onclick="addQuoteItem('POS-OR04')">
+            <span class="product-sku">REF. POS-OR04</span>
+            <img src="images/Organizador de Secretária Modular.jpg" class="img-fluid product-thumbnail"
+              alt="Organizador de Secretária">
+            <h3 class="product-title">Organizador de Secretária Modular</h3>
+            <div class="product-price-wrap">
+              <span class="badge-sob-cotacao"><i class="fas fa-file-invoice me-1"></i> Sob Cotação</span>
+            </div>
+            <span class="icon-cross" title="Adicionar à Lista de Cotação">
+              <i class="fas fa-plus"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- Product 5: Caderno Executivo -->
+        <div class="col-12 col-md-4 col-lg-3 mb-4 product-card-col" data-cat="escrita">
+          <div class="product-item" onclick="addQuoteItem('POS-CD01')">
+            <span class="product-sku">REF. POS-CD01</span>
+            <img src="images/agendaa.jpg" class="img-fluid product-thumbnail" alt="Caderno Executivo Azul Royal">
+            <h3 class="product-title">Caderno Executivo Capa Rígida</h3>
+            <div class="product-price-wrap">
+              <span class="badge-sob-cotacao"><i class="fas fa-file-invoice me-1"></i> Sob Cotação</span>
+            </div>
+            <span class="icon-cross" title="Adicionar à Lista de Cotação">
+              <i class="fas fa-plus"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- Product 6: Pastas de Arquivo -->
+        <div class="col-12 col-md-4 col-lg-3 mb-4 product-card-col" data-cat="escrita">
+          <div class="product-item" onclick="addQuoteItem('POS-ARV2')">
+            <span class="product-sku">REF. POS-ARV2</span>
+            <img src="images/pasta de arquivo.jpg" class="img-fluid product-thumbnail"
+              alt="Pastas de Arquivo de Alavanca">
+            <h3 class="product-title">Pastas Arquivo Alavanca A4 (Kit 5)</h3>
+            <div class="product-price-wrap">
+              <span class="badge-sob-cotacao"><i class="fas fa-file-invoice me-1"></i> Sob Cotação</span>
+            </div>
+            <span class="icon-cross" title="Adicionar à Lista de Cotação">
+              <i class="fas fa-plus"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- Product 7: Cadeira Ergonómica -->
+        <div class="col-12 col-md-4 col-lg-3 mb-4 product-card-col" data-cat="mobiliario">
+          <div class="product-item" onclick="addQuoteItem('POS-CDER')">
+            <span class="product-sku">REF. POS-CDER</span>
+            <img src="images/cadeira02.jpg" class="img-fluid product-thumbnail" alt="Cadeira Ergonómica Executiva">
+            <h3 class="product-title">Cadeira Ergonómica com Apoio Lombar</h3>
+            <div class="product-price-wrap">
+              <span class="badge-sob-cotacao"><i class="fas fa-file-invoice me-1"></i> Sob Cotação</span>
+            </div>
+            <span class="icon-cross" title="Adicionar à Lista de Cotação">
+              <i class="fas fa-plus"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- Product 8: Destruidora de Papel -->
+        <div class="col-12 col-md-4 col-lg-3 mb-4 product-card-col" data-cat="equipamento">
+          <div class="product-item" onclick="addQuoteItem('POS-DST0')">
+            <span class="product-sku">REF. POS-DST0</span>
+            <img src="images/mesa de escritorio.jpg" class="img-fluid product-thumbnail" alt="Destruidora de Papel">
+            <h3 class="product-title">Destruidora de Papel Corte Cruzado</h3>
+            <div class="product-price-wrap">
+              <span class="badge-sob-cotacao"><i class="fas fa-file-invoice me-1"></i> Sob Cotação</span>
+            </div>
+            <span class="icon-cross" title="Adicionar à Lista de Cotação">
+              <i class="fas fa-plus"></i>
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Custom Order Banner -->
+      <div class="row mt-5">
+        <div class="col-12">
+          <div class="p-5 rounded-4 text-white text-center"
+            style="background: linear-gradient(135deg, var(--pos-navy) 0%, var(--pos-royal) 100%);">
+            <h3 class="fw-bold mb-3">Não encontrou o artigo específico que procura?</h3>
+            <p class="mb-4 text-white-50 mx-auto" style="max-width: 650px;">
+              Temos acesso a mais de 3.500 referências através da nossa rede internacional de procurement e fabricantes
+              diretos. Envie a sua lista de especificações.
+            </p>
+            <a href="contact.html" class="btn btn-secondary px-4 py-3">
+              <i class="fas fa-paper-plane me-2"></i> Solicitar Cotação Personalizada
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <!-- End Product Catalog Grid Section -->
+
+  <!-- Start Footer Section -->
+  <footer class="footer-section">
+    <div class="container relative">
+
+      <div class="row g-5 mb-5">
+        <div class="col-lg-4">
+          <div class="mb-4 footer-logo-wrap">
+            <img src="images/logo.png" alt="POS Pro-Office Solution" style="height: 48px; width: auto;">
+          </div>
+          <p class="footer-about-text">
+            Fornecimento corporativo contínuo para empresas e instituições em Moçambique. Stock garantido, marcas 100%
+            originais e faturação mensal flexível.
+          </p>
+
+          <ul class="contact-mini-list">
+            <li><i class="fa fa-map-marker-alt"></i> Avenida da Malhangalene, Loja 49, R/C, Maputo</li>
+            <li><i class="fa fa-phone"></i> +258 84 56 86 905 | +258 87 08 09 009</li>
+            <li><i class="fa fa-envelope"></i> comercial@posprooficesolution.com</li>
+            <li><i class="fa fa-id-card"></i> NUIT: 401168826</li>
+          </ul>
+
+          <ul class="list-unstyled custom-social">
+            <li><a href="#"><span class="fa fa-brands fa-facebook-f"></span></a></li>
+            <li><a href="#"><span class="fa fa-brands fa-linkedin-in"></span></a></li>
+            <li><a href="#"><span class="fa fa-brands fa-instagram"></span></a></li>
+            <li><a href="https://wa.me/258845686905" target="_blank"><span class="fa fa-brands fa-whatsapp"></span></a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="row links-wrap">
+            <div class="col-6 col-sm-6 col-md-3">
+              <h4>Navegação</h4>
+              <ul class="list-unstyled">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="shop.html">Catálogo B2B</a></li>
+                <li><a href="about.html">Sobre Nós</a></li>
+                <li><a href="services.html">Serviços</a></li>
+                <li><a href="contact.html">Contactos</a></li>
+              </ul>
+            </div>
+
+            <div class="col-6 col-sm-6 col-md-3">
+              <h4>Categorias</h4>
+              <ul class="list-unstyled">
+                <li><a href="shop.html">Papel & Impressão</a></li>
+                <li><a href="shop.html">Toners Originais</a></li>
+                <li><a href="shop.html">Escrita & Pastas</a></li>
+                <li><a href="shop.html">Mobiliário Ergonómico</a></li>
+              </ul>
+            </div>
+
+            <div class="col-6 col-sm-6 col-md-3">
+              <h4>Soluções B2B</h4>
+              <ul class="list-unstyled">
+                <li><a href="services.html">Avenças Mensais</a></li>
+                <li><a href="services.html">Outsourcing de Impressão</a></li>
+                <li><a href="services.html">Faturação a 30 Dias</a></li>
+                <li><a href="contact.html">Apoio a Concursos</a></li>
+              </ul>
+            </div>
+
+            <div class="col-6 col-sm-6 col-md-3">
+              <h4>Contactos</h4>
+              <ul class="list-unstyled">
+                <li><a href="contact.html">Maputo, Loja 49</a></li>
+                <li><a href="tel:+258845686905">+258 84 56 86 905</a></li>
+                <li><a href="mailto:comercial@posprooficesolution.com">Email Comercial</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="border-top copyright">
+        <div class="row pt-4">
+          <div class="col-lg-6">
+            <p class="mb-2 text-center text-lg-start">
+              &copy; 2026 POS Pro-Office Solution, Lda. Todos os direitos reservados. NUIT: 401168826. Maputo,
+              Moçambique.
+            </p>
+          </div>
+
+          <div class="col-lg-6 text-center text-lg-end">
+            <ul class="list-unstyled d-inline-flex ms-auto">
+              <li class="me-4"><a href="#">Termos & Condições</a></li>
+              <li><a href="#">Política de Privacidade</a></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </footer>
+  <!-- End Footer Section -->
+
+  <!-- Quotation Slide-Out Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeQuoteDrawer()"></div>
+  <div class="quote-drawer" id="quoteDrawer">
+    <div class="drawer-header">
+      <h3><i class="fas fa-file-invoice me-2"></i> Lista de Cotação</h3>
+      <button class="drawer-close-btn" onclick="closeQuoteDrawer()">&times;</button>
+    </div>
+    <div class="drawer-body" id="drawerItemsContainer">
+      <!-- Populated dynamically by js/custom.js -->
+    </div>
+    <div class="drawer-footer">
+      <div class="drawer-total">
+        <span>Total de Artigos:</span>
+        <span id="drawerTotalMT">0 unidades</span>
+      </div>
+      <div class="d-grid gap-2">
+        <button class="btn btn-secondary w-100" onclick="sendQuoteWhatsApp()">
+          <i class="fab fa-whatsapp me-2"></i> Enviar Proposta via WhatsApp
+        </button>
+        <a href="cart.html" class="btn btn-white-outline text-dark border-secondary w-100">
+          Ver Tabela de Cotação Completa
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/258845686905?text=Ol%C3%A1%20POS%20Pro-Office%20Solution,%20gostaria%20de%20solicitar%20uma%20cota%C3%A7%C3%A3o%20para%20a%20minha%20empresa."
+    class="floating-whatsapp" target="_blank" title="Fale connosco pelo WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/tiny-slider.js"></script>
+  <script src="js/custom.js"></script>
+  <script>
+    // Filter buttons logic
+    document.querySelectorAll('.filter-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('.filter-btn').forEach(function (b) {
+          b.classList.remove('btn-primary', 'active');
+          b.classList.add('btn-outline-secondary');
+        });
+        this.classList.remove('btn-outline-secondary');
+        this.classList.add('btn-primary', 'active');
+
+        var cat = this.getAttribute('data-category');
+        document.querySelectorAll('.product-card-col').forEach(function (card) {
+          if (cat === 'all' || card.getAttribute('data-cat') === cat) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>

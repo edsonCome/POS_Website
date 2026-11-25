@@ -1,0 +1,18 @@
+# Sistema / macOS / Windows
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ficheiros temporários e backups
+*.tmp
+*.bak
+*.log
+
+# Pasta do template original não utilizada em produção
+furni-v1.0.0/
